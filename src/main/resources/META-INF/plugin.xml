@@ -13,5 +13,6 @@
     <completion.contributor language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorCompletion"/>
     <lang.documentationProvider language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorDocumentationProvider"/>
     <lang.formatter language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorFormattingModelBuilder"/>
+    <toolWindow id="JMS Selector" anchor="bottom" factoryClass="io.mapsmessaging.development.intellij.selector.SelectorPlaygroundFactory"/>
   </extensions>
 </idea-plugin>
