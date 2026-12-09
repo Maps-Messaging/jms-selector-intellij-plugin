@@ -12,7 +12,7 @@ Standalone IntelliJ IDEA language support for the [MapsMessaging JMS Selector li
 
 ## Build
 
-Requires JDK 21 and IntelliJ IDEA 2025.3. Run `gradle test` and `gradle buildPlugin` from the repository root. Install the resulting ZIP in `build/distributions` using Settings > Plugins > Install Plugin from Disk.
+Requires JDK 21 and IntelliJ IDEA 2025.3. Run `./gradlew test` and `./gradlew buildPlugin` (`gradlew.bat` on Windows) from the repository root. Install the resulting ZIP in `build/distributions` using Settings > Plugins > Install Plugin from Disk.
 
 The playground uses the selector library's Boolean evaluation API. A rejected result can also represent an evaluation error swallowed by that API. No server is required.
 
