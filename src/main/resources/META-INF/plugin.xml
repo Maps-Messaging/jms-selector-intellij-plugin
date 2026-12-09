@@ -9,5 +9,9 @@
     <lang.parserDefinition language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorParserDefinition"/>
     <lang.syntaxHighlighterFactory language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorHighlighterFactory"/>
     <lang.braceMatcher language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorBraceMatcher"/>
+    <externalAnnotator language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorAnnotator"/>
+    <completion.contributor language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorCompletion"/>
+    <lang.documentationProvider language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorDocumentationProvider"/>
+    <lang.formatter language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorFormattingModelBuilder"/>
   </extensions>
 </idea-plugin>
