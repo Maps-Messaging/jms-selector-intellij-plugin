@@ -1,0 +1,13 @@
+<idea-plugin>
+  <id>io.mapsmessaging.development.intellij.selector</id>
+  <name>JMS Selector</name>
+  <vendor url="https://mapsmessaging.io">MapsMessaging B.V.</vendor>
+  <description>Language support for MapsMessaging JMS Selector expressions.</description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <fileType name="Selector" language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorFileType" fieldName="INSTANCE" extensions="selector;jmsselector"/>
+    <lang.parserDefinition language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorParserDefinition"/>
+    <lang.syntaxHighlighterFactory language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorHighlighterFactory"/>
+    <lang.braceMatcher language="Selector" implementationClass="io.mapsmessaging.development.intellij.selector.SelectorBraceMatcher"/>
+  </extensions>
+</idea-plugin>
